@@ -1,0 +1,675 @@
+antecedente,consecuente,soporte,confianza,lift
+co op,multiplayer,0.0679,0.813,4.8256
+multiplayer,co op,0.0679,0.4028,4.8256
+visual novel,anime,0.0523,0.5933,3.9905
+anime,visual novel,0.0523,0.3518,3.9905
+2d + retro,pixel graphics,0.0541,0.7456,3.4816
+relaxing,casual + cute,0.0552,0.4312,3.0253
+casual + cute,relaxing,0.0552,0.3873,3.0253
+indie + pixel graphics,2d + action,0.0526,0.4285,2.8488
+2d + action,indie + pixel graphics,0.0526,0.3495,2.8488
+female protagonist,anime,0.0521,0.4177,2.8096
+anime,female protagonist,0.0521,0.3501,2.8096
+indie + relaxing,casual + singleplayer,0.0533,0.7634,2.7227
+2d + action,pixel graphics + singleplayer,0.0638,0.4241,2.6577
+pixel graphics + singleplayer,2d + action,0.0638,0.3998,2.6577
+retro,pixel graphics + singleplayer,0.0561,0.4208,2.6372
+pixel graphics + singleplayer,retro,0.0561,0.3513,2.6372
+horror,first person,0.0614,0.4333,2.6212
+first person,horror,0.0614,0.3714,2.6212
+2d + action,pixel graphics,0.0844,0.5609,2.6193
+pixel graphics,2d + action,0.0844,0.394,2.6193
+2d + action + singleplayer,pixel graphics,0.0638,0.5594,2.6123
+casual + colorful,cute,0.0682,0.5942,2.6081
+2d + action + indie,pixel graphics,0.0526,0.5582,2.6068
+casual + colorful,cute + singleplayer,0.0522,0.4553,2.5981
+casual + colorful + singleplayer,cute,0.0522,0.5899,2.5896
+fantasy,rpg + singleplayer,0.0608,0.3873,2.5696
+rpg + singleplayer,fantasy,0.0608,0.4031,2.5696
+retro + singleplayer,pixel graphics,0.0561,0.5483,2.5603
+retro,pixel graphics,0.0722,0.5424,2.5328
+pixel graphics,retro,0.0722,0.3373,2.5328
+retro,2d + pixel graphics,0.0541,0.4058,2.5207
+2d + pixel graphics,retro,0.0541,0.3357,2.5207
+3d,first person,0.0829,0.4098,2.479
+first person,3d,0.0829,0.5018,2.479
+adventure + atmospheric,exploration + singleplayer,0.0674,0.3849,2.4618
+exploration + singleplayer,adventure + atmospheric,0.0674,0.4311,2.4618
+visual novel,story rich,0.057,0.6467,2.4478
+casual + relaxing,cute,0.0552,0.5494,2.4117
+3d + singleplayer,first person,0.0595,0.3968,2.4004
+first person,3d + singleplayer,0.0595,0.3601,2.4004
+first person + singleplayer,3d,0.0595,0.4848,2.3951
+indie + story rich,adventure + atmospheric,0.053,0.4185,2.3896
+adventure + atmospheric,indie + story rich,0.053,0.3024,2.3896
+colorful + singleplayer,casual + cute,0.0522,0.3402,2.3866
+casual + cute,colorful + singleplayer,0.0522,0.3665,2.3866
+2d + colorful,cute,0.055,0.5395,2.3683
+puzzle + story rich,atmospheric,0.0518,0.6404,2.3678
+adventure + first person,atmospheric,0.0563,0.6349,2.3476
+exploration,adventure + atmospheric,0.0863,0.4097,2.3395
+adventure + atmospheric,exploration,0.0863,0.4928,2.3395
+casual + cute,colorful,0.0682,0.4783,2.3275
+colorful,casual + cute,0.0682,0.3318,2.3275
+fantasy + singleplayer,rpg,0.0608,0.5016,2.3235
+adventure + atmospheric,singleplayer + story rich,0.0844,0.4818,2.2919
+singleplayer + story rich,adventure + atmospheric,0.0844,0.4014,2.2919
+rpg,fantasy,0.0776,0.3594,2.2913
+fantasy,rpg,0.0776,0.4947,2.2913
+2d + indie,pixel graphics + singleplayer,0.0828,0.3645,2.284
+pixel graphics + singleplayer,2d + indie,0.0828,0.519,2.284
+relaxing + singleplayer,casual + indie,0.0533,0.5281,2.2688
+adventure + horror,atmospheric,0.0559,0.611,2.2592
+shooter + singleplayer,action,0.0782,0.9447,2.2589
+casual + cute + singleplayer,colorful,0.0522,0.4639,2.2576
+relaxing,casual + singleplayer,0.0809,0.6322,2.255
+horror,adventure + atmospheric,0.0559,0.3946,2.2535
+adventure + atmospheric,horror,0.0559,0.3193,2.2535
+indie + pixel graphics,2d + singleplayer,0.0828,0.6751,2.2523
+exploration,adventure + atmospheric + singleplayer,0.0674,0.32,2.2477
+adventure + atmospheric + singleplayer,exploration,0.0674,0.4735,2.2477
+relaxing,casual + indie + singleplayer,0.0533,0.4161,2.2456
+story rich,adventure + atmospheric + singleplayer,0.0844,0.3193,2.2433
+adventure + atmospheric + singleplayer,story rich,0.0844,0.5927,2.2433
+cute + relaxing,casual,0.0552,0.8638,2.2395
+shooter,action,0.1126,0.9342,2.2338
+shooter,action + singleplayer,0.0782,0.649,2.2023
+adventure + atmospheric + indie,story rich,0.053,0.5794,2.1931
+atmospheric + indie,puzzle + singleplayer,0.0562,0.4036,2.1926
+puzzle + singleplayer,atmospheric + indie,0.0562,0.3052,2.1926
+relaxing,cute,0.0639,0.4992,2.1915
+2d + cute,colorful,0.055,0.4499,2.1893
+indie + relaxing + singleplayer,casual,0.0533,0.8437,2.1875
+exploration + story rich,atmospheric,0.0534,0.5906,2.1837
+indie + story rich,atmospheric + singleplayer,0.059,0.4659,2.1781
+indie + relaxing,casual,0.0586,0.8392,2.1757
+cute,colorful,0.1017,0.4462,2.1714
+colorful,cute,0.1017,0.4947,2.1714
+horror + singleplayer,atmospheric,0.058,0.5848,2.1623
+2d + adventure,pixel graphics + singleplayer,0.0591,0.3433,2.1515
+pixel graphics + singleplayer,2d + adventure,0.0591,0.3707,2.1515
+story rich,adventure + atmospheric,0.0995,0.3765,2.1498
+adventure + atmospheric,story rich,0.0995,0.568,2.1498
+colorful + singleplayer,cute,0.075,0.4885,2.1441
+cute,colorful + singleplayer,0.075,0.3293,2.1441
+action + pixel graphics,2d + indie,0.0526,0.486,2.1387
+indie + pixel graphics + singleplayer,2d,0.0828,0.8121,2.1309
+action + indie + pixel graphics,2d,0.0526,0.8109,2.1278
+anime + singleplayer,cute,0.0527,0.4817,2.1146
+adventure + puzzle,atmospheric + singleplayer,0.0608,0.4505,2.1063
+cute + singleplayer,2d + casual,0.0627,0.3577,2.0954
+2d + casual,cute + singleplayer,0.0627,0.3672,2.0954
+action + pixel graphics + singleplayer,2d,0.0638,0.7957,2.0876
+cute + indie,casual + singleplayer,0.0697,0.5847,2.0855
+adventure + puzzle + singleplayer,atmospheric,0.0608,0.5637,2.0845
+casual + pixel graphics,2d,0.052,0.7941,2.0835
+colorful,cute + singleplayer,0.075,0.365,2.083
+cute + singleplayer,colorful,0.075,0.428,2.083
+atmospheric + story rich,exploration,0.0534,0.4383,2.0808
+relaxing + singleplayer,casual,0.0809,0.8024,2.0804
+puzzle + story rich,adventure + singleplayer,0.0571,0.7057,2.0696
+adventure + exploration + singleplayer,atmospheric,0.0674,0.5585,2.0652
+atmospheric,adventure + exploration,0.0863,0.3191,2.0605
+adventure + exploration,atmospheric,0.0863,0.5573,2.0605
+indie + pixel graphics,2d,0.0962,0.7844,2.0582
+exploration + indie,adventure + singleplayer,0.0688,0.7011,2.0558
+adventure + story rich,atmospheric + singleplayer,0.0844,0.4378,2.0467
+atmospheric + singleplayer,adventure + story rich,0.0844,0.3945,2.0467
+action + pixel graphics,2d,0.0844,0.78,2.0465
+exploration + singleplayer,adventure + story rich,0.0616,0.394,2.0442
+adventure + story rich,exploration + singleplayer,0.0616,0.3196,2.0442
+pixel graphics + singleplayer,2d,0.1241,0.7777,2.0405
+2d,pixel graphics + singleplayer,0.1241,0.3256,2.0405
+adventure + puzzle,exploration,0.0579,0.429,2.0364
+adventure + exploration,atmospheric + singleplayer,0.0674,0.4352,2.0349
+atmospheric + singleplayer,adventure + exploration,0.0674,0.3151,2.0349
+relaxing,casual,0.1005,0.7849,2.0349
+adventure + pixel graphics + singleplayer,2d,0.0591,0.7745,2.0321
+adventure + indie + story rich,atmospheric,0.053,0.5495,2.0319
+atmospheric + story rich,adventure + singleplayer,0.0844,0.6924,2.0305
+cute + singleplayer,anime,0.0527,0.3007,2.0226
+anime,cute + singleplayer,0.0527,0.3544,2.0226
+atmospheric + indie,singleplayer + story rich,0.059,0.4235,2.0149
+adventure + puzzle,singleplayer + story rich,0.0571,0.4232,2.0135
+horror,atmospheric,0.0771,0.5439,2.0112
+2d + adventure,pixel graphics,0.0741,0.4302,2.0089
+pixel graphics,2d + adventure,0.0741,0.3461,2.0089
+relaxing,colorful,0.0528,0.4126,2.0078
+adventure + puzzle + singleplayer,story rich,0.0571,0.5296,2.0047
+anime,cute,0.0679,0.4564,2.0034
+exploration + story rich,adventure + singleplayer,0.0616,0.6812,1.9975
+indie + story rich,adventure + singleplayer,0.0862,0.6809,1.9968
+adventure + puzzle,atmospheric,0.0728,0.5395,1.9947
+adventure + pixel graphics,2d + singleplayer,0.0591,0.597,1.9918
+pixel graphics,2d + indie,0.0962,0.4494,1.9777
+2d + indie,pixel graphics,0.0962,0.4235,1.9777
+2d + casual,cute,0.0768,0.4499,1.9751
+cute,2d + casual,0.0768,0.3372,1.9751
+atmospheric + indie,adventure + story rich,0.053,0.3804,1.974
+2d,pixel graphics,0.161,0.4224,1.9726
+pixel graphics,2d,0.161,0.7518,1.9726
+action + pixel graphics,2d + singleplayer,0.0638,0.5897,1.9676
+atmospheric + puzzle,story rich,0.0518,0.5197,1.9673
+2d + casual + singleplayer,cute,0.0627,0.4479,1.9662
+relaxing,casual + indie,0.0586,0.4574,1.9651
+2d + adventure + singleplayer,pixel graphics,0.0591,0.4206,1.9643
+pixel graphics + retro,2d,0.0541,0.7482,1.9632
+adventure + pixel graphics,2d,0.0741,0.748,1.9627
+exploration + singleplayer + story rich,adventure,0.0616,0.8892,1.956
+indie + singleplayer + story rich,atmospheric,0.059,0.5289,1.9558
+cute + puzzle,casual,0.0522,0.7528,1.9517
+2d + indie + singleplayer,pixel graphics,0.0828,0.4172,1.9481
+pixel graphics,2d + indie + singleplayer,0.0828,0.3867,1.9481
+adventure + singleplayer + story rich,atmospheric,0.0844,0.5264,1.9463
+atmospheric,adventure + singleplayer + story rich,0.0844,0.3119,1.9463
+first person,adventure + atmospheric,0.0563,0.3406,1.9451
+adventure + atmospheric,first person,0.0563,0.3215,1.9451
+colorful + indie,casual + singleplayer,0.0547,0.5453,1.945
+atmospheric + exploration,story rich,0.0534,0.5121,1.9382
+2d + singleplayer,pixel graphics,0.1241,0.414,1.9335
+pixel graphics,2d + singleplayer,0.1241,0.5795,1.9335
+2d + puzzle,casual + singleplayer,0.0603,0.542,1.9332
+adventure + exploration + singleplayer,story rich,0.0616,0.5104,1.932
+puzzle + singleplayer + story rich,adventure,0.0571,0.878,1.9313
+adventure + puzzle,story rich,0.0688,0.5098,1.9297
+2d + casual,puzzle + singleplayer,0.0603,0.3532,1.9189
+puzzle + singleplayer,2d + casual,0.0603,0.3276,1.9189
+horror,atmospheric + singleplayer,0.058,0.4096,1.9153
+adventure + story rich,atmospheric,0.0995,0.5161,1.9082
+atmospheric,adventure + story rich,0.0995,0.3678,1.9082
+atmospheric + indie + singleplayer,puzzle,0.0562,0.448,1.9047
+arcade,action,0.0837,0.7958,1.9029
+adventure + story rich,exploration,0.0769,0.3993,1.8953
+exploration,adventure + story rich,0.0769,0.3653,1.8953
+atmospheric + exploration,adventure + singleplayer,0.0674,0.6463,1.8951
+adventure + exploration,singleplayer + story rich,0.0616,0.3978,1.8922
+family friendly,casual + singleplayer,0.056,0.5299,1.89
+arcade + singleplayer,action,0.0577,0.7884,1.8851
+adventure + atmospheric,puzzle + singleplayer,0.0608,0.347,1.8848
+puzzle + singleplayer,adventure + atmospheric,0.0608,0.3301,1.8848
+adventure + exploration,story rich,0.0769,0.4969,1.8808
+atmospheric + exploration + singleplayer,adventure,0.0674,0.8538,1.8781
+exploration,first person,0.0652,0.3096,1.8725
+first person,exploration,0.0652,0.3945,1.8725
+family friendly,casual,0.0763,0.7222,1.8725
+exploration + story rich,adventure,0.0769,0.8509,1.8718
+puzzle + story rich,adventure,0.0688,0.8501,1.87
+indie + story rich,atmospheric,0.0639,0.5051,1.8676
+exploration + singleplayer,atmospheric,0.0789,0.505,1.8671
+2d + adventure,singleplayer + story rich,0.0676,0.3924,1.8666
+singleplayer + story rich,2d + adventure,0.0676,0.3216,1.8666
+family friendly + singleplayer,casual,0.056,0.7197,1.866
+first person + singleplayer,atmospheric,0.0619,0.5042,1.8643
+arcade,action + singleplayer,0.0577,0.5481,1.86
+indie + puzzle,casual + singleplayer,0.0751,0.5166,1.8426
+atmospheric + indie,puzzle,0.0602,0.4323,1.838
+colorful + cute,casual + singleplayer,0.0522,0.514,1.8331
+2d + casual + singleplayer,puzzle,0.0603,0.4309,1.8317
+atmospheric,first person,0.0818,0.3026,1.8308
+first person,atmospheric,0.0818,0.4951,1.8308
+exploration,atmospheric,0.1043,0.4951,1.8307
+atmospheric,exploration,0.1043,0.3856,1.8307
+2d + cute,casual + singleplayer,0.0627,0.5127,1.8284
+atmospheric + singleplayer + story rich,adventure,0.0844,0.831,1.828
+adventure + singleplayer + story rich,exploration,0.0616,0.3843,1.8243
+atmospheric + indie + story rich,adventure,0.053,0.8285,1.8224
+exploration + singleplayer,adventure + indie,0.0688,0.4402,1.8209
+action + exploration + singleplayer,adventure,0.0501,0.8275,1.8203
+atmospheric + exploration,adventure,0.0863,0.8275,1.8202
+2d + adventure + singleplayer,story rich,0.0676,0.4807,1.8197
+anime + singleplayer,story rich,0.0525,0.48,1.8167
+adventure + atmospheric + singleplayer,puzzle,0.0608,0.4268,1.8145
+relaxing,puzzle,0.0546,0.4267,1.814
+atmospheric + story rich,puzzle,0.0518,0.4251,1.8071
+indie + puzzle,atmospheric + singleplayer,0.0562,0.3863,1.8059
+colorful + cute + singleplayer,casual,0.0522,0.6965,1.8057
+atmospheric + story rich,adventure + indie,0.053,0.4346,1.7979
+atmospheric + singleplayer,story rich,0.1015,0.4747,1.7967
+story rich,atmospheric + singleplayer,0.1015,0.3843,1.7967
+atmospheric + story rich,adventure,0.0995,0.8163,1.7957
+atmospheric + puzzle,adventure + singleplayer,0.0608,0.6097,1.788
+atmospheric,singleplayer + story rich,0.1015,0.3754,1.7858
+singleplayer + story rich,atmospheric,0.1015,0.483,1.7858
+action + exploration,adventure + singleplayer,0.0501,0.607,1.7801
+atmospheric + indie + singleplayer,story rich,0.059,0.4702,1.7796
+adventure + singleplayer,story rich,0.1603,0.47,1.7791
+story rich,adventure + singleplayer,0.1603,0.6067,1.7791
+female protagonist,story rich,0.0582,0.4674,1.7691
+adventure + atmospheric,puzzle,0.0728,0.4155,1.7662
+puzzle,adventure + atmospheric,0.0728,0.3093,1.7662
+2d + story rich,adventure + singleplayer,0.0676,0.6016,1.7642
+casual + singleplayer,cute,0.1126,0.4017,1.7631
+cute,casual + singleplayer,0.1126,0.4943,1.7631
+cute + indie,2d + singleplayer,0.063,0.5284,1.763
+exploration + puzzle,adventure,0.0579,0.7973,1.754
+puzzle + singleplayer,casual + indie,0.0751,0.4082,1.7536
+casual + indie,puzzle + singleplayer,0.0751,0.3228,1.7536
+2d + adventure,story rich,0.0798,0.4631,1.753
+story rich,2d + adventure,0.0798,0.302,1.753
+atmospheric + singleplayer,exploration,0.0789,0.3691,1.7522
+exploration,atmospheric + singleplayer,0.0789,0.3748,1.7522
+first person,atmospheric + singleplayer,0.0619,0.3746,1.7513
+atmospheric + indie,adventure + singleplayer,0.083,0.5964,1.7489
+cute + indie + singleplayer,casual,0.0697,0.6742,1.7478
+casual + puzzle,cute,0.0522,0.3976,1.7455
+colorful + cute,casual,0.0682,0.6707,1.7388
+atmospheric + indie,story rich,0.0639,0.4592,1.7382
+2d + casual,puzzle,0.0697,0.4084,1.7361
+exploration + indie + singleplayer,adventure,0.0688,0.7886,1.7348
+funny + singleplayer,cute,0.0501,0.3945,1.7317
+cute + indie,casual,0.0795,0.6676,1.7308
+2d + casual,colorful,0.0607,0.3555,1.73
+funny,cute,0.0699,0.3938,1.7284
+cute,funny,0.0699,0.3069,1.7284
+casual + indie + singleplayer,puzzle,0.0751,0.4055,1.7238
+puzzle,casual + indie + singleplayer,0.0751,0.3194,1.7238
+exploration + indie,adventure,0.0765,0.7792,1.7141
+cute + singleplayer,casual + indie,0.0697,0.3975,1.7076
+atmospheric,story rich,0.1218,0.4505,1.7053
+story rich,atmospheric,0.1218,0.4612,1.7053
+action + exploration,adventure,0.064,0.775,1.7048
+indie + singleplayer + story rich,adventure,0.0862,0.7731,1.7008
+casual + story rich,adventure + singleplayer,0.0528,0.5793,1.6988
+exploration + singleplayer,adventure,0.1207,0.7719,1.6979
+adventure + indie,singleplayer + story rich,0.0862,0.3565,1.6958
+singleplayer + story rich,adventure + indie,0.0862,0.4099,1.6958
+co op,action,0.0591,0.7079,1.6926
+adventure + casual + singleplayer,story rich,0.0528,0.447,1.6919
+adventure + rpg,story rich,0.055,0.4456,1.6867
+puzzle + singleplayer,2d + indie,0.0705,0.383,1.6854
+2d + indie,puzzle + singleplayer,0.0705,0.3102,1.6854
+anime,singleplayer + story rich,0.0525,0.3531,1.68
+exploration,adventure + singleplayer,0.1207,0.5729,1.6799
+adventure + singleplayer,exploration,0.1207,0.3539,1.6799
+adventure,singleplayer + story rich,0.1603,0.3526,1.6773
+singleplayer + story rich,adventure,0.1603,0.7625,1.6773
+exploration + singleplayer,story rich,0.0693,0.4431,1.6771
+indie + story rich,adventure,0.0964,0.7615,1.6751
+2d + cute + singleplayer,casual,0.0627,0.6454,1.6733
+2d + puzzle + singleplayer,casual,0.0603,0.6444,1.6707
+cute + singleplayer,casual,0.1126,0.6426,1.6661
+indie + puzzle + singleplayer,atmospheric,0.0562,0.4497,1.6627
+atmospheric,puzzle + singleplayer,0.0826,0.3053,1.6583
+puzzle + singleplayer,atmospheric,0.0826,0.4485,1.6583
+exploration,adventure + indie + singleplayer,0.0688,0.3267,1.6564
+adventure + indie + singleplayer,exploration,0.0688,0.3489,1.6564
+anime,story rich,0.065,0.4373,1.6553
+story rich,adventure + indie + singleplayer,0.0862,0.3262,1.6537
+adventure + indie + singleplayer,story rich,0.0862,0.4369,1.6537
+adventure + casual,cute,0.0587,0.3767,1.6534
+casual + indie + singleplayer,cute,0.0697,0.3759,1.6501
+cute,casual + indie + singleplayer,0.0697,0.3058,1.6501
+2d + singleplayer + story rich,adventure,0.0676,0.7475,1.6443
+puzzle,atmospheric + singleplayer,0.0826,0.351,1.641
+atmospheric + singleplayer,puzzle,0.0826,0.386,1.641
+exploration + singleplayer,action + adventure,0.0501,0.3205,1.6391
+singleplayer + strategy,simulation,0.0646,0.4126,1.6332
+action + story rich,adventure,0.0544,0.7421,1.6324
+relaxing,simulation,0.0528,0.4121,1.6311
+2d + exploration,adventure,0.0519,0.7413,1.6306
+2d + cute,casual,0.0768,0.6282,1.6286
+exploration,story rich,0.0904,0.4293,1.6249
+story rich,exploration,0.0904,0.3423,1.6249
+2d + puzzle,casual,0.0697,0.6267,1.6247
+simulation + singleplayer,strategy,0.0646,0.3477,1.6237
+strategy,simulation + singleplayer,0.0646,0.3015,1.6237
+colorful + indie + singleplayer,casual,0.0547,0.6258,1.6226
+cute,casual,0.1425,0.6257,1.6222
+casual,cute,0.1425,0.3696,1.6222
+atmospheric + puzzle + singleplayer,adventure,0.0608,0.7359,1.6189
+adventure,exploration,0.1549,0.3407,1.6172
+exploration,adventure,0.1549,0.7352,1.6172
+indie + puzzle,2d + singleplayer,0.0705,0.4847,1.6171
+casual + singleplayer + story rich,adventure,0.0528,0.7336,1.6138
+adventure + casual,singleplayer + story rich,0.0528,0.3386,1.6107
+action + adventure + singleplayer,exploration,0.0501,0.339,1.6093
+puzzle + singleplayer,adventure + story rich,0.0571,0.3101,1.609
+atmospheric + puzzle,adventure,0.0728,0.7301,1.606
+atmospheric + singleplayer,adventure + indie,0.083,0.3881,1.6055
+adventure + indie,atmospheric + singleplayer,0.083,0.3434,1.6055
+story rich,adventure,0.1927,0.7295,1.6047
+adventure,story rich,0.1927,0.424,1.6047
+colorful + indie,casual,0.062,0.618,1.6023
+cute + indie + singleplayer,2d,0.063,0.6092,1.5985
+puzzle,casual + indie,0.0875,0.3721,1.5985
+casual + indie,puzzle,0.0875,0.376,1.5985
+horror,story rich,0.0598,0.4219,1.5971
+atmospheric + horror,adventure,0.0559,0.7255,1.596
+adventure + casual,puzzle,0.0584,0.375,1.5942
+adventure + exploration,puzzle,0.0579,0.3736,1.5882
+indie + simulation,casual + singleplayer,0.0545,0.445,1.587
+action + atmospheric,adventure + singleplayer,0.0557,0.54,1.5835
+simulation,strategy,0.0857,0.339,1.5833
+strategy,simulation,0.0857,0.4,1.5833
+puzzle + singleplayer,adventure + indie,0.0704,0.3823,1.5813
+cute + singleplayer,2d + indie,0.063,0.3592,1.5809
+funny,colorful,0.0576,0.3244,1.5785
+rpg + singleplayer,story rich,0.0628,0.4163,1.5759
+2d + puzzle,indie + singleplayer,0.0705,0.6336,1.5733
+2d + atmospheric,adventure + singleplayer,0.0503,0.5365,1.5731
+2d + indie,casual + singleplayer,0.0999,0.4397,1.5682
+casual + singleplayer,2d + indie,0.0999,0.3563,1.5682
+atmospheric,puzzle,0.0997,0.3685,1.5664
+puzzle,atmospheric,0.0997,0.4236,1.5664
+puzzle,casual + singleplayer,0.1033,0.439,1.5657
+casual + singleplayer,puzzle,0.1033,0.3683,1.5657
+singleplayer + story rich,exploration,0.0693,0.3295,1.5644
+exploration,singleplayer + story rich,0.0693,0.3288,1.5644
+2d + story rich,adventure,0.0798,0.7101,1.5621
+indie + puzzle,casual,0.0875,0.6018,1.5602
+3d,exploration,0.0665,0.3286,1.5597
+exploration,3d,0.0665,0.3157,1.5597
+indie + puzzle + singleplayer,casual,0.0751,0.6014,1.5593
+casual + cute,puzzle,0.0522,0.3665,1.5581
+adventure + indie + singleplayer,atmospheric,0.083,0.4209,1.5562
+atmospheric,adventure + indie + singleplayer,0.083,0.3069,1.5562
+action + adventure,exploration,0.064,0.3272,1.5531
+exploration,action + adventure,0.064,0.3037,1.5531
+adventure + casual,story rich,0.0637,0.4089,1.5479
+adventure + singleplayer,atmospheric,0.1424,0.4174,1.5435
+atmospheric,adventure + singleplayer,0.1424,0.5264,1.5435
+2d + colorful,casual,0.0607,0.5952,1.5431
+pixel graphics + singleplayer,action + indie,0.0524,0.3286,1.5411
+retro,action + singleplayer,0.0604,0.4538,1.5397
+casual + story rich,adventure,0.0637,0.6997,1.5392
+cute + indie,2d,0.0699,0.5864,1.5385
+casual + singleplayer,colorful,0.0886,0.3159,1.537
+colorful,casual + singleplayer,0.0886,0.4309,1.537
+casual + puzzle + singleplayer,2d,0.0603,0.584,1.5323
+casual + puzzle,2d + singleplayer,0.0603,0.459,1.5314
+2d + pixel graphics,action + indie,0.0526,0.3265,1.5313
+exploration + singleplayer,puzzle,0.0563,0.3601,1.5311
+colorful + singleplayer,casual + indie,0.0547,0.3562,1.53
+indie + puzzle,atmospheric,0.0602,0.4137,1.5299
+action + atmospheric + singleplayer,adventure,0.0557,0.6906,1.5193
+2d + adventure + singleplayer,puzzle,0.0502,0.3573,1.5191
+adventure + indie + singleplayer,puzzle,0.0704,0.3568,1.5167
+adventure + story rich,puzzle,0.0688,0.3568,1.5166
+horror + singleplayer,adventure,0.0684,0.6894,1.5165
+multiplayer,action,0.1067,0.6332,1.5141
+adventure + singleplayer + story rich,puzzle,0.0571,0.3561,1.514
+multiplayer,action + singleplayer,0.0751,0.446,1.5135
+atmospheric + first person,adventure,0.0563,0.6879,1.5133
+indie + rpg,adventure + singleplayer,0.0542,0.5153,1.5112
+2d + indie + singleplayer,puzzle,0.0705,0.3551,1.5096
+story rich,adventure + indie,0.0964,0.3647,1.5088
+adventure + indie,story rich,0.0964,0.3986,1.5088
+action + indie + singleplayer,pixel graphics,0.0524,0.322,1.5036
+exploration,adventure + indie,0.0765,0.3631,1.5021
+adventure + indie,exploration,0.0765,0.3164,1.5021
+multiplayer + singleplayer,action,0.0751,0.628,1.5017
+casual + indie,cute,0.0795,0.3416,1.4997
+cute,casual + indie,0.0795,0.3491,1.4997
+colorful + singleplayer,casual,0.0886,0.5766,1.495
+rpg + story rich,adventure,0.055,0.6773,1.4898
+2d + adventure,rpg,0.0554,0.3216,1.4897
+2d + adventure,puzzle,0.0603,0.3501,1.4881
+rpg + singleplayer,adventure + indie,0.0542,0.3594,1.4868
+indie + puzzle + singleplayer,2d,0.0705,0.5643,1.4805
+indie + story rich,2d + singleplayer,0.056,0.4424,1.476
+action + atmospheric,adventure,0.0691,0.67,1.4738
+retro + singleplayer,2d,0.0573,0.5609,1.4716
+casual + cute,2d + singleplayer,0.0627,0.4398,1.4674
+2d + puzzle + singleplayer,indie,0.0705,0.7533,1.4666
+puzzle,exploration,0.0726,0.3085,1.4643
+exploration,puzzle,0.0726,0.3445,1.4643
+atmospheric + singleplayer,adventure,0.1424,0.6656,1.4641
+adventure,atmospheric + singleplayer,0.1424,0.3131,1.4641
+casual + cute + singleplayer,2d,0.0627,0.5567,1.4607
+atmospheric + indie + singleplayer,adventure,0.083,0.662,1.4563
+puzzle + singleplayer,casual,0.1033,0.561,1.4544
+cute + singleplayer,2d,0.0971,0.5543,1.4543
+2d + casual,indie + singleplayer,0.0999,0.5852,1.453
+puzzle + singleplayer,exploration,0.0563,0.3059,1.4521
+colorful + indie,2d,0.0555,0.5531,1.4511
+indie + pixel graphics,action + singleplayer,0.0524,0.4274,1.4504
+indie + rpg + singleplayer,adventure,0.0542,0.6588,1.4493
+casual,puzzle,0.1314,0.3406,1.4481
+puzzle,casual,0.1314,0.5585,1.4481
+colorful,casual,0.1147,0.5584,1.4477
+2d + atmospheric + singleplayer,adventure,0.0503,0.6571,1.4455
+atmospheric + indie,adventure,0.0914,0.6566,1.4444
+retro,2d + singleplayer,0.0573,0.4305,1.4363
+retro,action,0.0798,0.599,1.4324
+puzzle,2d + indie,0.0766,0.3255,1.4323
+2d + indie,puzzle,0.0766,0.3369,1.4323
+2d + singleplayer,casual + indie,0.0999,0.3333,1.432
+casual + indie,2d + singleplayer,0.0999,0.4292,1.432
+2d + adventure,exploration,0.0519,0.3014,1.4307
+funny + indie,casual,0.0518,0.5515,1.4299
+retro,2d,0.0725,0.5443,1.4282
+action + rpg,adventure,0.0537,0.6485,1.4265
+adventure,atmospheric,0.1751,0.3852,1.4244
+atmospheric,adventure,0.1751,0.6475,1.4244
+rpg,story rich,0.0811,0.3759,1.4227
+story rich,rpg,0.0811,0.3071,1.4227
+cute,2d + singleplayer,0.0971,0.4264,1.4226
+2d + singleplayer,cute,0.0971,0.3241,1.4226
+2d + casual,pixel graphics,0.052,0.3045,1.422
+2d + atmospheric,indie + singleplayer,0.0537,0.5722,1.4208
+horror,adventure,0.0915,0.6459,1.4208
+colorful + cute,2d,0.055,0.5412,1.4201
+casual + puzzle,indie + singleplayer,0.0751,0.5719,1.4201
+action + indie,pixel graphics,0.0648,0.304,1.4196
+pixel graphics,action + indie,0.0648,0.3027,1.4196
+indie + puzzle,adventure + singleplayer,0.0704,0.4838,1.4188
+indie + rpg,adventure,0.0678,0.6448,1.4184
+adventure + cute,casual,0.0587,0.5469,1.4179
+casual + puzzle + singleplayer,indie,0.0751,0.7277,1.4168
+horror,adventure + singleplayer,0.0684,0.4829,1.4162
+casual + indie + singleplayer,2d,0.0999,0.5392,1.4146
+casual + cute,2d,0.0768,0.5389,1.414
+retro + singleplayer,action,0.0604,0.5912,1.4135
+2d + atmospheric,adventure,0.0602,0.6417,1.4115
+adventure + indie,puzzle,0.0802,0.3319,1.411
+puzzle,adventure + indie,0.0802,0.3411,1.411
+2d,cute,0.1223,0.3209,1.4085
+cute,2d,0.1223,0.5368,1.4085
+3d + singleplayer,simulation,0.0532,0.3547,1.4039
+multiplayer,strategy,0.0506,0.3002,1.4017
+indie + simulation + singleplayer,casual,0.0545,0.5403,1.4008
+atmospheric + puzzle,indie + singleplayer,0.0562,0.5638,1.3998
+indie + simulation,casual,0.066,0.5392,1.398
+adventure + indie,atmospheric,0.0914,0.3781,1.3979
+atmospheric,adventure + indie,0.0914,0.3379,1.3979
+action + adventure + singleplayer,atmospheric,0.0557,0.377,1.3939
+casual + puzzle,2d,0.0697,0.5307,1.3924
+2d + indie + singleplayer,cute,0.063,0.3171,1.3919
+2d + casual + singleplayer,indie,0.0999,0.7138,1.3898
+casual + colorful,2d,0.0607,0.5289,1.3879
+2d + adventure,cute,0.0544,0.316,1.387
+atmospheric + indie,casual + singleplayer,0.0541,0.3888,1.3866
+indie + puzzle,2d,0.0766,0.5264,1.3811
+sci fi,action,0.0606,0.5775,1.3808
+3d + singleplayer,atmospheric,0.0559,0.3723,1.3767
+cute + singleplayer,puzzle,0.0565,0.3224,1.3706
+2d + atmospheric + singleplayer,indie,0.0537,0.7009,1.3647
+2d + adventure,indie + singleplayer,0.0947,0.5496,1.3647
+3d,atmospheric,0.0746,0.3684,1.3621
+female protagonist + singleplayer,adventure,0.0561,0.617,1.3573
+cute,2d + indie,0.0699,0.3066,1.3494
+2d + indie,cute,0.0699,0.3074,1.3494
+3d,simulation,0.0689,0.3407,1.3484
+puzzle + singleplayer,cute,0.0565,0.3069,1.3473
+2d + pixel graphics,action + singleplayer,0.0638,0.3962,1.3445
+puzzle,adventure + singleplayer,0.1078,0.4582,1.3436
+adventure + singleplayer,puzzle,0.1078,0.3161,1.3436
+rpg + singleplayer,adventure,0.092,0.6106,1.3432
+2d + puzzle,indie,0.0766,0.6881,1.3398
+atmospheric + casual,indie + singleplayer,0.0541,0.5395,1.3397
+first person,simulation,0.0559,0.3383,1.3389
+colorful + singleplayer,2d,0.0783,0.5099,1.3378
+puzzle + singleplayer,story rich,0.065,0.3532,1.3369
+puzzle + singleplayer,2d,0.0936,0.5084,1.334
+atmospheric + indie + puzzle,singleplayer,0.0562,0.9335,1.3319
+indie + rpg,2d,0.0533,0.5074,1.3312
+adventure + cute,2d,0.0544,0.5072,1.3308
+funny,casual,0.0911,0.5129,1.3298
+fantasy,story rich,0.0551,0.3512,1.3292
+puzzle,2d + singleplayer,0.0936,0.3979,1.3274
+2d + singleplayer,puzzle,0.0936,0.3122,1.3274
+2d + action + singleplayer,indie,0.0777,0.6816,1.327
+funny + singleplayer,casual,0.0649,0.5114,1.326
+atmospheric + puzzle + singleplayer,indie,0.0562,0.6805,1.3249
+2d + puzzle,adventure + singleplayer,0.0502,0.4516,1.3243
+2d + atmospheric + indie,singleplayer,0.0537,0.9275,1.3233
+2d + adventure + singleplayer,atmospheric,0.0503,0.3578,1.323
+puzzle + singleplayer,indie,0.1249,0.6787,1.3214
+visual novel,adventure,0.053,0.6006,1.3212
+female protagonist,adventure + singleplayer,0.0561,0.4503,1.3205
+puzzle,indie + singleplayer,0.1249,0.5311,1.3188
+indie + singleplayer,puzzle,0.1249,0.3102,1.3188
+indie + singleplayer + story rich,2d,0.056,0.5023,1.318
+casual + relaxing,indie + singleplayer,0.0533,0.5302,1.3164
+first person,action + singleplayer,0.0641,0.3878,1.316
+atmospheric + indie + story rich,singleplayer,0.059,0.9223,1.3159
+singleplayer + story rich,puzzle,0.065,0.3093,1.3149
+2d + indie + puzzle,singleplayer,0.0705,0.9208,1.3137
+2d + adventure + singleplayer,indie,0.0947,0.6734,1.3111
+pixel graphics + singleplayer,adventure + indie,0.0506,0.3169,1.3109
+atmospheric + casual + singleplayer,indie,0.0541,0.6728,1.31
+casual + singleplayer,2d,0.14,0.4992,1.3098
+2d,casual + singleplayer,0.14,0.3672,1.3098
+2d + indie + story rich,singleplayer,0.056,0.9175,1.3091
+action + adventure,atmospheric,0.0691,0.3536,1.3073
+adventure + casual,atmospheric,0.0551,0.3535,1.307
+adventure + indie,2d + singleplayer,0.0947,0.3917,1.3068
+2d + singleplayer,adventure + indie,0.0947,0.3159,1.3068
+2d + indie + pixel graphics,action,0.0526,0.5462,1.3061
+fantasy,adventure + singleplayer,0.0699,0.4453,1.3059
+2d + indie + singleplayer,casual,0.0999,0.5032,1.3047
+funny,casual + singleplayer,0.0649,0.3654,1.3033
+colorful,2d,0.102,0.4962,1.302
+story rich,puzzle,0.0809,0.3062,1.3015
+puzzle,story rich,0.0809,0.3438,1.3015
+anime + singleplayer,2d,0.0542,0.4959,1.3011
+2d + pixel graphics + singleplayer,indie,0.0828,0.6674,1.2994
+rpg,adventure + indie,0.0678,0.314,1.2989
+atmospheric + casual + indie,singleplayer,0.0541,0.91,1.2983
+casual + indie + relaxing,singleplayer,0.0533,0.9097,1.2979
+casual + puzzle,indie,0.0875,0.6662,1.297
+female protagonist,adventure,0.0735,0.5895,1.2969
+adventure + atmospheric + indie,singleplayer,0.083,0.9083,1.2958
+colorful,casual + indie,0.062,0.3016,1.2958
+adventure + puzzle,indie + singleplayer,0.0704,0.5218,1.2955
+cute,puzzle,0.0694,0.3046,1.2951
+2d,indie + singleplayer,0.1985,0.5209,1.2934
+indie + singleplayer,2d,0.1985,0.493,1.2934
+2d + adventure,atmospheric,0.0602,0.3493,1.2916
+indie + relaxing,singleplayer,0.0631,0.9048,1.2909
+2d + singleplayer,indie,0.1985,0.6624,1.2896
+indie,2d + singleplayer,0.1985,0.3865,1.2896
+adventure + pixel graphics + singleplayer,indie,0.0506,0.6622,1.2892
+puzzle + singleplayer,adventure,0.1078,0.5855,1.288
+casual + singleplayer,indie,0.1853,0.6609,1.2868
+indie,casual + singleplayer,0.1853,0.3608,1.2868
+atmospheric + indie,2d + singleplayer,0.0537,0.3855,1.2863
+2d + cute + indie,singleplayer,0.063,0.9012,1.2857
+atmospheric + indie,singleplayer,0.1254,0.9008,1.2852
+adventure + exploration + indie,singleplayer,0.0688,0.8997,1.2836
+2d + action,indie + singleplayer,0.0777,0.5167,1.283
+arcade,2d,0.0514,0.4887,1.2821
+action + casual + singleplayer,indie,0.0511,0.6584,1.2818
+casual + relaxing + singleplayer,indie,0.0533,0.6582,1.2815
+2d + casual + indie,singleplayer,0.0999,0.8975,1.2804
+2d + cute,indie + singleplayer,0.063,0.5148,1.2782
+2d + pixel graphics,indie + singleplayer,0.0828,0.5144,1.2773
+adventure + indie + story rich,singleplayer,0.0862,0.8942,1.2758
+action + pixel graphics + singleplayer,indie,0.0524,0.6541,1.2735
+colorful,2d + singleplayer,0.0783,0.381,1.2713
+adventure + puzzle + singleplayer,indie,0.0704,0.6529,1.2712
+pixel graphics,action + singleplayer,0.0802,0.3744,1.2704
+2d + indie,casual,0.1113,0.4899,1.2702
+3d + indie,singleplayer,0.0756,0.8899,1.2696
+2d + casual,indie,0.1113,0.6521,1.2696
+fantasy + singleplayer,2d,0.0586,0.4835,1.2686
+fantasy + singleplayer,adventure,0.0699,0.5767,1.2686
+exploration + indie,singleplayer,0.0873,0.889,1.2683
+indie + strategy,2d,0.0518,0.4832,1.2677
+adventure + pixel graphics,indie + singleplayer,0.0506,0.5104,1.2674
+indie + story rich,2d,0.061,0.4822,1.2651
+indie + pixel graphics,action,0.0648,0.5284,1.2634
+2d + cute + singleplayer,indie,0.063,0.6481,1.2618
+2d + adventure + indie,singleplayer,0.0947,0.8843,1.2617
+2d + rpg,adventure,0.0554,0.5734,1.2614
+first person,action,0.0872,0.5275,1.2613
+puzzle,adventure,0.1349,0.5733,1.2612
+rpg + singleplayer,2d,0.0724,0.4805,1.2608
+adventure + indie + singleplayer,2d,0.0947,0.4801,1.2596
+casual + colorful + indie,singleplayer,0.0547,0.8824,1.2589
+rpg,adventure,0.1233,0.5713,1.2566
+indie + story rich,singleplayer,0.1115,0.8807,1.2565
+casual + indie,2d,0.1113,0.4782,1.2548
+2d + pixel graphics,action,0.0844,0.524,1.253
+action + indie + singleplayer,2d,0.0777,0.4772,1.2521
+adventure + indie + puzzle,singleplayer,0.0704,0.877,1.2512
+adventure + cute + indie,singleplayer,0.0504,0.8765,1.2506
+rpg,adventure + singleplayer,0.092,0.4264,1.2503
+fantasy + indie,singleplayer,0.062,0.8761,1.25
+casual + cute + indie,singleplayer,0.0697,0.8759,1.2497
+first person + singleplayer,action,0.0641,0.5221,1.2483
+2d + indie,singleplayer,0.1985,0.8737,1.2465
+indie + strategy,casual,0.0515,0.4807,1.2464
+fantasy,2d + singleplayer,0.0586,0.3734,1.2456
+pixel graphics + singleplayer,indie,0.102,0.639,1.2442
+colorful + indie,singleplayer,0.0874,0.8714,1.2432
+adventure + puzzle,2d + singleplayer,0.0502,0.3725,1.243
+puzzle,2d,0.1113,0.473,1.241
+first person + singleplayer,adventure,0.0693,0.5641,1.2408
+anime,2d,0.0703,0.4729,1.2408
+cute + indie,adventure + singleplayer,0.0504,0.4228,1.24
+indie + puzzle + singleplayer,adventure,0.0704,0.5632,1.239
+cute + indie,singleplayer,0.1033,0.8674,1.2375
+2d + story rich,indie + singleplayer,0.056,0.4983,1.2372
+casual + strategy,indie,0.0515,0.6351,1.2366
+simulation,casual + singleplayer,0.0876,0.3467,1.2365
+casual + singleplayer,simulation,0.0876,0.3124,1.2365
+fantasy,2d,0.0739,0.4712,1.2364
+2d + casual + puzzle,singleplayer,0.0603,0.8649,1.234
+cute + singleplayer,story rich,0.0571,0.3257,1.2329
+indie + pixel graphics + singleplayer,action,0.0524,0.5142,1.2296
+2d + pixel graphics + singleplayer,action,0.0638,0.514,1.2291
+multiplayer,simulation,0.0523,0.3105,1.229
+first person,adventure + singleplayer,0.0693,0.419,1.2288
+first person + indie,singleplayer,0.0665,0.8606,1.2278
+2d + indie + pixel graphics,singleplayer,0.0828,0.8606,1.2278
+adventure + casual + singleplayer,indie,0.0744,0.6306,1.2278
+indie + puzzle,singleplayer,0.1249,0.859,1.2255
+casual + indie + puzzle,singleplayer,0.0751,0.8585,1.2248
+relaxing,indie + singleplayer,0.0631,0.4932,1.2246
+adventure + puzzle + singleplayer,2d,0.0502,0.4662,1.2232
+simulation + singleplayer,casual,0.0876,0.4717,1.2229
+2d + indie,adventure + singleplayer,0.0947,0.4167,1.2219
+anime + singleplayer,adventure,0.0608,0.5554,1.2218
+2d + action,indie,0.0942,0.6261,1.219
+relaxing + singleplayer,indie,0.0631,0.626,1.2187
+anime,2d + singleplayer,0.0542,0.3649,1.2173
+action + indie,2d + singleplayer,0.0777,0.3645,1.2161
+fantasy,adventure,0.0867,0.5526,1.2157
+indie + puzzle,adventure,0.0802,0.5517,1.2135
+casual + cute,indie + singleplayer,0.0697,0.4887,1.2134
+2d + action + pixel graphics,indie,0.0526,0.6231,1.2132
+casual,simulation,0.1182,0.3064,1.2126
+simulation,casual,0.1182,0.4677,1.2126
+casual + simulation + singleplayer,indie,0.0545,0.6222,1.2115
+casual,2d + singleplayer,0.14,0.3629,1.2107
+2d + singleplayer,casual,0.14,0.467,1.2107
+adventure + atmospheric + story rich,singleplayer,0.0844,0.8482,1.2102
+2d + adventure,indie,0.1071,0.6215,1.21
+indie + pixel graphics,adventure + singleplayer,0.0506,0.4122,1.2088
+2d + adventure + story rich,singleplayer,0.0676,0.8472,1.2087
+atmospheric + casual,adventure,0.0551,0.5492,1.2081
+pixel graphics,action,0.1082,0.5051,1.2078
+2d + singleplayer + story rich,indie,0.056,0.6191,1.2054
+casual + cute + singleplayer,indie,0.0697,0.6186,1.2043
+puzzle,indie,0.1454,0.6183,1.2039
+action + pixel graphics,indie + singleplayer,0.0524,0.4848,1.2038
+action + casual,indie,0.0692,0.6181,1.2034
+funny + singleplayer,2d,0.0582,0.4586,1.2032
+casual + colorful + singleplayer,indie,0.0547,0.6176,1.2025
+singleplayer + strategy,2d,0.0717,0.458,1.2016
+atmospheric + story rich,indie + singleplayer,0.059,0.4839,1.2014
+pixel graphics + singleplayer,action,0.0802,0.5024,1.2014
+2d + atmospheric,indie,0.0579,0.6169,1.2011
+indie + retro,singleplayer,0.0566,0.8417,1.2008
+2d + puzzle,singleplayer,0.0936,0.8412,1.2001
